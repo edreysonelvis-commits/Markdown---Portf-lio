@@ -1,9 +1,17 @@
 # portfólio
+Se precisar consultar o [Markdown](https://pt.wikipedia.org/wiki/Ceratossauro)
 
 ##### configuração de software
+Este repositório representa meu conhecimento sobre configurações de software
 
-&nbsp; Teste
+[Acessar Linux](#Linux)
 
-   _Parágrafo 1_
+## Linux
+Linha de comandos da CMD
+sudo apt-get install x (instala um programa ou pacote)   
+sudo apt-get search x  (busca de arquivos)
 
-Parágrafo 2.
+##### configuração de software 2
+
+## windows 
+### Interface Gráfica
