@@ -15,3 +15,4 @@ sudo apt-get search x  (busca de arquivos)
 
 ## windows 
 ### Interface Gráfica
+# Usuários e grupos
